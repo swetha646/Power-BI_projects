@@ -62,19 +62,19 @@ The objective is to identify factors associated with customer churn and provide 
 
 **Customer Churn Overview**
 
-![Customer overview](IBM%20Customer%20Churn%20Analysis/Dashboards/01_Customer_overview.png)
+![Customer Overview](IBM%20Customer%20Churn%20Analysis/Dashboards/Customer%20overview.png)
 
 **Customer Behaviour & Churn Analysis**
 
-![Customer behaviour](IBM%20Customer%20Churn%20Analysis/Dashboards/02_Customer behaviour and churn analysis.png)
+![Customer Behaviour](IBM%20Customer%20Churn%20Analysis/Dashboards/Customer%20behaviour%20and%20churn%20analysis.png)
 
 **Revenue & Customer Retention Analysis**
 
-![Revenue Analysis](IBM%20Customer%20Churn%20Analysis/Dashboards/03_Revenue_Analysis.png)
+![Revenue Analysis](IBM%20Customer%20Churn%20Analysis/Dashboards/revenue%20and%20customer%20retention.png)
 
 **Key Findings & Insights**
 
-![Key Insights](IBM%20Customer%20Churn%20Analysis/Dashboards/04_Key_Insights.png)
+![Key Findings](IBM%20Customer%20Churn%20Analysis/Dashboards/key%20findings%20and%20insights.png)
 
 ### 💡 Key Findings
 
@@ -123,11 +123,11 @@ Presents order delivery status, cancellations, returns, return reasons, monthly 
 
 **Sales Performance Dashboard**
 
-![Sales Performance](Sales%20Analysis/Dashboards/Sales%20Performance.webp)
+![Sales Performance](Sales%20Analysis/Dashboards/Sales%20Performance.png)
 
 **Return & Order Analysis Dashboard**
 
-![Return and Order Analysis](Sales%20Analysis/Dashboards/Return%20%26%20Order%20Analysis.webp)
+![Return and Order Analysis](Sales%20Analysis/Dashboards/Return%20%26%20Order%20Analysis.png)
 
 ### 🛠️ Tools Used
 
