@@ -62,11 +62,11 @@ The objective is to identify factors associated with customer churn and provide 
 
 **Customer Churn Overview**
 
-![Customer Churn Overview](IBM%20Customer%20Churn%20Analysis/Dashboards/01_Churn_Overview.png)
+![Customer Churn Overview](IBM%20Customer%20Churn%20Analysis/Dashboards/01_Customer_overview.png)
 
 **Customer Behaviour & Churn Analysis**
 
-![Customer Behaviour](IBM%20Customer%20Churn%20Analysis/Dashboards/02_Customer_Behaviour.png)
+![Customer behaviour](IBM%20Customer%20Churn%20Analysis/Dashboards/02_Customer behaviour and churn analysis.png)
 
 **Revenue & Customer Retention Analysis**
 
